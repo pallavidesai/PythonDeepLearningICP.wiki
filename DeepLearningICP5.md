@@ -33,6 +33,18 @@ I added following layers into my code
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/WithoutChanging1.PNG)
 
+## Visualize the graph and loss with TensorBoard
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/TensorflowAcc.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/Tensorflowloss.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/Tensorflowgraph.PNG)
+
+
+
+
+
 
 
 
