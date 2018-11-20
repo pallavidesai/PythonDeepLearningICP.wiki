@@ -51,6 +51,12 @@ More Convolution layers are added like below
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/withchnage.PNG)
 
+## Reason for increased efficiency
+
+* Adding more layers will help you to extract more features
+* And hence adding more hidden layers, it will give more accuracy
+* Adding layers increases the number of weights in the network, ergo the model complexity. 
+
 ## Visualize the graph and loss with TensorBoard
 
 ## Accuracy Graph
