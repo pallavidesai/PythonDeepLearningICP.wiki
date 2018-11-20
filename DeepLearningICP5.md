@@ -10,7 +10,9 @@
 ## Introduction
 
 * Used cifar10 dataset for image prediction
-* 
+* Size of rectifier activation function is 3×3
+* Size of Max Pool layer is 2×2
+* Used Dropout layer at 20%
 
 ## Description 
 
@@ -31,21 +33,35 @@ We will fit the model and test accuracy using train and test data set
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/model.PNG) 
 
-### Scenario 2 :
+## Scenario 2 :
 
-I added following layers into my code
+## Accuracy = 55.93 %
+
+I added following convolution layers to my code
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/convolution.PNG)
+
+Result changed when compared to previous model. Accuracy increased
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/WithChanging.PNG)
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/WithoutChanging1.PNG)
 
+More Convolution layers are added like below 
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/withchnage.PNG)
+
 ## Visualize the graph and loss with TensorBoard
+
+## Accuracy Graph
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/TensorflowAcc.PNG)
 
+## Loss Graph
+
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/Tensorflowloss.PNG)
+
+## Tensorflow Graph
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/Tensorflowgraph.PNG)
 
