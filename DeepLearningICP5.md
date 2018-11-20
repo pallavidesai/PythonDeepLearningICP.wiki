@@ -1,5 +1,8 @@
 # Deep Learning ICP 5
 
+## Video Link
+### 
+
 ## Objective 
 
 * To check how performance of our model changes by adding more convolutional layer
@@ -70,6 +73,28 @@ More Convolution layers are added like below
 ## Tensorflow Graph
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/Tensorflowgraph.PNG)
+
+## Predict the first 4 image of the test data
+
+* To the above model, few lines of extra code was added
+* Data Augmentation is done as shown below
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/p1.PNG)
+
+Label in the data set is printed along with the predicted value is as shown below
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/p2.PNG)
+
+Below Image shows results of it
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/p3.PNG)
+
+## Reference 
+
+https://gist.github.com/hiepph/8c679cdf5910dff2bebc0d1332dfa9a3
+ 
+
+
 
 
 
