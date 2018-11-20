@@ -14,14 +14,22 @@
 
 ## Description 
 
-![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/convolution.PNG)
-
-
-### Scenario 1 : 
-
-When We had only 1 layer 
+## Scenario 1 : 
+## Accuracy = 42.71 %
 
 ![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/WithoutChanging.PNG)
+
+When we have following convolution layer with following hyper parameter.
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/scenario1.PNG)
+
+First we will import necessary libraries 
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/import.PNG)
+
+We will fit the model and test accuracy using train and test data set 
+
+![](https://github.com/pallavidesai/PythonDeepLearningICP/blob/master/DLICP5/document/model.PNG) 
 
 ### Scenario 2 :
 
